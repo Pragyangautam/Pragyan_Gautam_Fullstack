@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<link rel="stylesheet" href="style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Edu Stack</title>
+</head>
+<body> 
+	<header class="site-title">
+		<nav>
+			<a href="#dashboard"><img src="logo.png" alt="Edu Stack" id="logoimage"> Edu Stack</a>
+			<ul>
+				<li><a href="#dashboard">Dashboard</a></li>
+				<li><a href="#resources">Resources</a></li>
+				<li><a href="#notes">Notes</a></li>
+			</ul>
+		</nav>
+	</header>
+	<div-"videocontent">
+	</div>
+
+	<main>
+		<section class="welcome-banner">
+			<span id="hello-user">Hello User</span><br>
+			<p>Let's learn something new today!</p>
+		</section>
+		<section class="audio/video">
+			<audio controls>
+    <source src="correct.mp3" type="audio/mpeg">
+</audio>
+<video width="400" height="250" controls>
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support video.
+</video>
+		</section>
+		<section class="your-courses">
+			<h2>Your Courses</h2>
+
+			<div class="course1">
+				<h3>Web Development</h3>
+				<img src="web-dev-image.png" alt="Web Development">
+				<div>
+					<label for="web-dev-progress">Course Progress:</label>
+					<progress id="web-dev-progress" max="100" value="70">70%</progress>
+				</div>
+				<button type="button">Download Certificate</button>
+			</div>
+
+			<div class="course2">
+				<h3>Starting With AI</h3>
+				<img src="ai-course-image.jpg" alt="Starting With AI">
+				<div>
+					<label for="ai-progress">Course Progress:</label>
+					<progress id="ai-progress" max="100" value="80">80%</progress>
+				</div>
+				<button type="button">Continue Learning</button>
+			</div>
+		</section>
+
+		<section class="suggested-courses">
+			<h2>Suggested Courses</h2>
+
+			<div class="suggested-course1">
+				<h3>Python for Data Science</h3>
+				<img src="python-ds.png" alt="Python for Data Science">
+				<p>Master data analysis, Pandas, and visualization from scratch.</p>
+				<span>Duration: 6 Weeks | Level: Beginner</span><br>
+				<button type="button">Enroll Now</button>
+			</div>
+
+			<div class="suggested-course2">
+				<h3>UI/UX Design Fundamentals</h3>
+				<img src="ui-ux.png" alt="UI/UX Design Fundamentals">
+				<p>Learn wireframing, prototyping, and user-centered design principles.</p>
+				<span>Duration: 4 Weeks | Level: Beginner</span><br>
+				<button type="button">Enroll Now</button>
+			</div>
+
+			<div class="suggested-course3">
+				<h3>Database Management & SQL</h3>
+				<img src="sql-course.png" alt="Database Management and SQL">
+				<p>Build relational databases and write efficient queries for web apps.</p>
+				<span>Duration: 5 Weeks | Level: Intermediate</span><br>
+				<button type="button">Enroll Now</button>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<p>&copy; 2026 Edu Stack. All rights reserved.</p>
+	</footer>
+</body>
+</html>
